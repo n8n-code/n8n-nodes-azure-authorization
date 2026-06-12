@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureAuthorization",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-authorization"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-authorization?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
